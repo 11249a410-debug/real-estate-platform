@@ -1,0 +1,58 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.filter{
+text-align:center;
+margin:20px;
+}
+
+.add-property{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+}
+
+.add-property input,
+.add-property select{
+display:block;
+margin:10px 0;
+padding:10px;
+width:100%;
+}
+
+button{
+background:#3498db;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+.property-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.property{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+}
+
+.property h3{
+margin:0;
+}
