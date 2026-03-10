@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Real Estate Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Real Estate Listings</h1>
+</header>
+
+<section class="filter">
+<select id="filterType">
+<option value="all">All Properties</option>
+<option value="House">House</option>
+<option value="Apartment">Apartment</option>
+<option value="Land">Land</option>
+</select>
+<button onclick="filterProperties()">Filter</button>
+</section>
+
+<section class="add-property">
+
+<h2>Add Property</h2>
+
+<input type="text" id="title" placeholder="Property Title">
+
+<input type="text" id="location" placeholder="Location">
+
+<input type="number" id="price" placeholder="Price">
+
+<select id="type">
+<option value="House">House</option>
+<option value="Apartment">Apartment</option>
+<option value="Land">Land</option>
+</select>
+
+<button onclick="addProperty()">Add Property</button>
+
+</section>
+
+<section id="propertyList" class="property-list"></section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
